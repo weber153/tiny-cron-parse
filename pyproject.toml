@@ -1,0 +1,14 @@
+[project]
+name = "tiny-cron-parse"
+version = "0.1.0"
+description = "Reads five-field cron expressions and returns the next matching local time."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
